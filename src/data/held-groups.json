@@ -8264,5 +8264,150 @@
     "featured": false,
     "published": false,
     "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
+  },
+  {
+    "id": "cand-mx5acveu-rgvi5n",
+    "slug": "telegram-pmpcertificationz",
+    "title": "PMP ACP RMP - All PMI Certification – Telegram — Channel photo updated",
+    "platform": "telegram",
+    "vertical": "study-prep",
+    "category": "networking-certifications",
+    "subcategory": null,
+    "tags": [
+      "CEH",
+      "CCNA",
+      "CCNP",
+      "PMP"
+    ],
+    "examFamilies": [
+      "cybersecurity-certifications",
+      "networking-certifications",
+      "project-management"
+    ],
+    "exams": [
+      "ceh",
+      "ccna",
+      "ccnp",
+      "pmp",
+      "prince2"
+    ],
+    "targetMarkets": [],
+    "certificationProvider": null,
+    "studyTypes": [
+      "discussion"
+    ],
+    "examLevel": null,
+    "inviteUrl": "https://t.me/pmpcertificationz",
+    "description": null,
+    "language": null,
+    "country": null,
+    "accessType": "unknown",
+    "communityType": "discussion",
+    "memberCount": null,
+    "memberCountSource": null,
+    "memberCountCheckedAt": null,
+    "verificationStatus": "unverified",
+    "linkStatus": "unknown",
+    "lastCheckedAt": null,
+    "sourceUrls": [
+      "https://t.me/s/pmpcertificationz?before=7"
+    ],
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-12-01T22:45:54.822Z",
+    "updatedAt": null,
+    "safetyFlags": [],
+    "featured": false,
+    "published": false,
+    "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
+  },
+  {
+    "id": "cand-mx5acwcb-siam3h",
+    "slug": "telegram-nianticofficial",
+    "title": "Ingress – Telegram — Additionally, we are returning the 2x AP boosts to First Saturdays from 8:00 AM to 8:00 PM (local t",
+    "platform": "telegram",
+    "vertical": "study-prep",
+    "category": "college-admissions",
+    "subcategory": null,
+    "tags": [
+      "SAT"
+    ],
+    "examFamilies": [
+      "college-admissions"
+    ],
+    "exams": [
+      "sat"
+    ],
+    "targetMarkets": [],
+    "certificationProvider": null,
+    "studyTypes": [
+      "discussion"
+    ],
+    "examLevel": null,
+    "inviteUrl": "https://t.me/nianticofficial",
+    "description": null,
+    "language": null,
+    "country": null,
+    "accessType": "unknown",
+    "communityType": "discussion",
+    "memberCount": null,
+    "memberCountSource": null,
+    "memberCountCheckedAt": null,
+    "verificationStatus": "unverified",
+    "linkStatus": "unknown",
+    "lastCheckedAt": null,
+    "sourceUrls": [
+      "https://t.me/s/NianticOfficial?before=1100"
+    ],
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-12-01T22:45:56.026Z",
+    "updatedAt": null,
+    "safetyFlags": [],
+    "featured": false,
+    "published": false,
+    "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
+  },
+  {
+    "id": "cand-mx5acx9r-kjkgki",
+    "slug": "whatsapp-ibf03ehzk2h4ihe7mghpv4",
+    "title": "WhatsApp Group Invite — Features Calling Messaging Groups Channels Meta AI Status Security Parental controls Privacy Blo",
+    "platform": "whatsapp",
+    "vertical": "study-prep",
+    "category": "general-study",
+    "subcategory": null,
+    "tags": [
+      "study"
+    ],
+    "examFamilies": [
+      "general-study"
+    ],
+    "exams": [],
+    "targetMarkets": [],
+    "certificationProvider": null,
+    "studyTypes": [
+      "discussion"
+    ],
+    "examLevel": null,
+    "inviteUrl": "https://chat.whatsapp.com/Ibf03ehzK2H4ihE7mgHPV4",
+    "description": null,
+    "language": null,
+    "country": null,
+    "accessType": "unknown",
+    "communityType": "discussion",
+    "memberCount": null,
+    "memberCountSource": null,
+    "memberCountCheckedAt": null,
+    "verificationStatus": "unverified",
+    "linkStatus": "unknown",
+    "lastCheckedAt": null,
+    "sourceUrls": [
+      "https://chat.whatsapp.com/Ibf03ehzK2H4ihE7mgHPV4"
+    ],
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-12-01T22:45:57.231Z",
+    "updatedAt": null,
+    "safetyFlags": [],
+    "featured": false,
+    "published": false,
+    "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
   }
 ]
