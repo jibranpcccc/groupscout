@@ -119,3 +119,4 @@
 {"timestamp":"2026-12-16T00:28:42.773Z","provider":"tavily-search","requests":25,"rawCandidates":143,"active":1,"newPending":1,"duplicates":74}
 {"timestamp":"2026-12-16T15:28:23.297Z","provider":"tavily-search","requests":25,"rawCandidates":142,"active":0,"newPending":0,"duplicates":76}
 {"timestamp":"2026-12-17T11:01:38.232Z","provider":"tavily-search","requests":25,"rawCandidates":150,"active":5,"newPending":5,"duplicates":77}
+{"timestamp":"2026-12-18T10:38:38.452Z","provider":"tavily-search","requests":25,"rawCandidates":161,"active":8,"newPending":8,"duplicates":72}
