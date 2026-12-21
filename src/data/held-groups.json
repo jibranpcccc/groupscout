@@ -11471,5 +11471,141 @@
     "featured": false,
     "published": false,
     "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
+  },
+  {
+    "id": "cand-mxx7y9rx-bh06a4",
+    "slug": "telegram-agentmeridian",
+    "title": "Meridian - DLMM Agent – Telegram — Listens across various Discord sources",
+    "platform": "telegram",
+    "vertical": "study-prep",
+    "category": "general-study",
+    "subcategory": null,
+    "tags": [
+      "study"
+    ],
+    "examFamilies": [
+      "general-study"
+    ],
+    "exams": [],
+    "targetMarkets": [],
+    "certificationProvider": null,
+    "studyTypes": [
+      "discussion"
+    ],
+    "examLevel": null,
+    "inviteUrl": "https://t.me/agentmeridian",
+    "description": null,
+    "language": null,
+    "country": null,
+    "accessType": "unknown",
+    "communityType": "discussion",
+    "memberCount": null,
+    "memberCountSource": null,
+    "memberCountCheckedAt": null,
+    "verificationStatus": "unverified",
+    "linkStatus": "unknown",
+    "lastCheckedAt": null,
+    "sourceUrls": [
+      "https://t.me/s/agentmeridian?before=80"
+    ],
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-12-21T11:56:07.293Z",
+    "updatedAt": null,
+    "safetyFlags": [],
+    "featured": false,
+    "published": false,
+    "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
+  },
+  {
+    "id": "cand-mxx7yapk-uvpe7o",
+    "slug": "telegram-vw8u5gf789pinja1",
+    "title": "Telegram: Join Group Chat — Download JEE Study Material | ASPIRANT HUB 33 subscribers 🚀 JEE Study Material | ASPIRANT H",
+    "platform": "telegram",
+    "vertical": "study-prep",
+    "category": "entrance-exams",
+    "subcategory": null,
+    "tags": [
+      "JEE"
+    ],
+    "examFamilies": [
+      "entrance-exams"
+    ],
+    "exams": [
+      "jee"
+    ],
+    "targetMarkets": [],
+    "certificationProvider": null,
+    "studyTypes": [
+      "discussion"
+    ],
+    "examLevel": null,
+    "inviteUrl": "https://t.me/+vw8u5gf789pinja1",
+    "description": null,
+    "language": null,
+    "country": null,
+    "accessType": "unknown",
+    "communityType": "discussion",
+    "memberCount": null,
+    "memberCountSource": null,
+    "memberCountCheckedAt": null,
+    "verificationStatus": "unverified",
+    "linkStatus": "unknown",
+    "lastCheckedAt": null,
+    "sourceUrls": [
+      "https://t.me/+Vw8u5Gf789piNjA1"
+    ],
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-12-21T11:56:08.504Z",
+    "updatedAt": null,
+    "safetyFlags": [],
+    "featured": false,
+    "published": false,
+    "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
+  },
+  {
+    "id": "cand-mxx7ybn5-t6m0rh",
+    "slug": "telegram-lsatstudygroup",
+    "title": "LSAT Study Group – Telegram — LSAT Study Group @lsatstudygroup 2 subscribers Advice from a network of LSAT Tutors Downlo",
+    "platform": "telegram",
+    "vertical": "study-prep",
+    "category": "law",
+    "subcategory": null,
+    "tags": [
+      "LSAT"
+    ],
+    "examFamilies": [
+      "law"
+    ],
+    "exams": [
+      "lsat"
+    ],
+    "targetMarkets": [],
+    "certificationProvider": null,
+    "studyTypes": [
+      "discussion"
+    ],
+    "examLevel": null,
+    "inviteUrl": "https://t.me/lsatstudygroup",
+    "description": null,
+    "language": null,
+    "country": null,
+    "accessType": "unknown",
+    "communityType": "discussion",
+    "memberCount": null,
+    "memberCountSource": null,
+    "memberCountCheckedAt": null,
+    "verificationStatus": "unverified",
+    "linkStatus": "unknown",
+    "lastCheckedAt": null,
+    "sourceUrls": [
+      "https://t.me/s/lsatstudygroup"
+    ],
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-12-21T11:56:09.713Z",
+    "updatedAt": null,
+    "safetyFlags": [],
+    "featured": false,
+    "published": false,
+    "heldReason": "linkStatus=unknown — moved from normal pending per observation-phase rule (pending must be active-only)"
   }
 ]
