@@ -1,342 +1,5 @@
 [
   {
-    "rejectedAt": "2026-08-21T09:57:03.020Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/CPbQ8NWWDkgHqMMxCPtQ9o",
-    "sourceUrl": "https://chat.whatsapp.com/CPbQ8NWWDkgHqMMxCPtQ9o",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.021Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/FZQv2GGtMAUCj1vFgTL9Pj",
-    "sourceUrl": "https://chat.whatsapp.com/FZQv2GGtMAUCj1vFgTL9Pj",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.022Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/BzSSJPotV8aKxKyf4fN7dn",
-    "sourceUrl": "https://chat.whatsapp.com/BzSSJPotV8aKxKyf4fN7dn",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.022Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/C6B4HEzDE4S96cMA6Gt1nK",
-    "sourceUrl": "https://chat.whatsapp.com/C6B4HEzDE4S96cMA6Gt1nK",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.022Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/L1ueKg2npBhCP3jVfYpz4I",
-    "sourceUrl": "https://chat.whatsapp.com/L1ueKg2npBhCP3jVfYpz4I",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.023Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/Fxv3ezI5kgm4UXKTra7gC3",
-    "sourceUrl": "https://chat.whatsapp.com/Fxv3ezI5kgm4UXKTra7gC3",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.023Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/YOUR_GROUP_INVITE_CODE",
-    "sourceUrl": "https://chat.whatsapp.com/YOUR_GROUP_INVITE_CODE",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.024Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://discord.com/invite/mhBpMwSY9e",
-    "sourceUrl": "https://discord.com/invite/mhBpMwSY9e",
-    "platform": "discord"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.024Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/ctpethiopia",
-    "sourceUrl": "https://www.t.me/s/ctpethiopia?before=247",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.025Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/JpuZsqQwx5r3FXLpCbMfav",
-    "sourceUrl": "https://chat.whatsapp.com/JpuZsqQwx5r3FXLpCbMfav",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.025Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/HyO0yKKbdCmBkAW6VmoFfW",
-    "sourceUrl": "https://chat.whatsapp.com/HyO0yKKbdCmBkAW6VmoFfW",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.026Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://discord.com/invite/dion-training-solutions-841367242909941761",
-    "sourceUrl": "https://discord.com/invite/dion-training-solutions-841367242909941761",
-    "platform": "discord"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.026Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/codingwallahsir",
-    "sourceUrl": "https://t.me/s/CodingWallahSir?before=298",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.027Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/daily_writeups",
-    "sourceUrl": "https://t.me/s/Daily_Writeups/94096?q=%23data_analysis",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.027Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/rlebanon",
-    "sourceUrl": "https://t.me/s/RLebanon?before=12424",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.028Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/lichessdotorg",
-    "sourceUrl": "https://t.me/s/lichessdotorg?before=2304",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.028Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/nusbuzz",
-    "sourceUrl": "https://t.me/s/nusbuzz?before=454",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.029Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/nuscomputingclub",
-    "sourceUrl": "https://t.me/s/nuscomputingclub?before=1726",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.029Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/forexchasersofficial",
-    "sourceUrl": "https://t.me/s/forexchasersofficial?before=",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.030Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/LRRZL4egaTBLnQECTefjSW",
-    "sourceUrl": "https://chat.whatsapp.com/LRRZL4egaTBLnQECTefjSW",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.031Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/KuXI3gIqzYk35l4H2MINPX",
-    "sourceUrl": "https://chat.whatsapp.com/KuXI3gIqzYk35l4H2MINPX",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.031Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/HLvZvEnQ9tgJWqXjR3p5ke",
-    "sourceUrl": "https://chat.whatsapp.com/HLvZvEnQ9tgJWqXjR3p5ke",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.032Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/HijGB5U4gxK8a8uYGnUrQ3",
-    "sourceUrl": "https://chat.whatsapp.com/HijGB5U4gxK8a8uYGnUrQ3",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.032Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/DpgJ8SZMfBB041II4sCMA3",
-    "sourceUrl": "https://chat.whatsapp.com/DpgJ8SZMfBB041II4sCMA3",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.033Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/HyxAW2SM97RBZcQF7HApwt",
-    "sourceUrl": "https://chat.whatsapp.com/HyxAW2SM97RBZcQF7HApwt",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.033Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/Fi1eGoDOn7x0JIo5YHVmFT",
-    "sourceUrl": "https://chat.whatsapp.com/Fi1eGoDOn7x0JIo5YHVmFT",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.034Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/HNyt1X6H6DhG3FYf5mN3yq",
-    "sourceUrl": "https://chat.whatsapp.com/HNyt1X6H6DhG3FYf5mN3yq",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.034Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/C36NwJxLXKl2oRSKOGoptn",
-    "sourceUrl": "https://chat.whatsapp.com/C36NwJxLXKl2oRSKOGoptn",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T09:57:03.035Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/your-link",
-    "sourceUrl": "https://chat.whatsapp.com/your-link",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-21T11:07:08.351Z",
-    "reason": "exam-dump-violation",
-    "candidateUrl": "https://t.me/learning_updates",
-    "sourceUrl": "https://t.me/s/learning_updates?after=478",
-    "platform": "telegram",
-    "notes": "Advertises IT Certification Dumps and Coursera Quiz Answers in channel description"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.445Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/oliveboardapp",
-    "sourceUrl": "https://t.me/s/OliveboardApp?before=21970",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.449Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/sliit_23",
-    "sourceUrl": "https://t.me/s/sliit_23?before=70",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.449Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/teneo_official_announcements",
-    "sourceUrl": "https://t.me/s/teneo_official_announcements?before=94",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.449Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://t.me/quantum_space",
-    "sourceUrl": "https://t.me/s/quantum_space?before=117",
-    "platform": "telegram"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.450Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/JXnGfjF9Zn2DzNNGdkUlO0",
-    "sourceUrl": "https://chat.whatsapp.com/JXnGfjF9Zn2DzNNGdkUlO0",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.450Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/HdfJI4LWRov8wyA1HfToYR",
-    "sourceUrl": "https://chat.whatsapp.com/HdfJI4LWRov8wyA1HfToYR",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.450Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/LIPsHkZtcjaLA3zy5DQ92y",
-    "sourceUrl": "https://chat.whatsapp.com/LIPsHkZtcjaLA3zy5DQ92y",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.451Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/GlYVdiTLJvf8A1w3G2G9PT",
-    "sourceUrl": "https://chat.whatsapp.com/GlYVdiTLJvf8A1w3G2G9PT",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.451Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/GMG19prZIPdIQDPTlOL1t9",
-    "sourceUrl": "https://chat.whatsapp.com/GMG19prZIPdIQDPTlOL1t9",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.451Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/GWZwZeFvd6mH1wMT2Cyps0",
-    "sourceUrl": "https://chat.whatsapp.com/GWZwZeFvd6mH1wMT2Cyps0",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.452Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/IBQpVp6maboEvSVwAZaKYc",
-    "sourceUrl": "https://chat.whatsapp.com/IBQpVp6maboEvSVwAZaKYc",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.452Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/invite/8q30jUtxrGGIE8NALMWRWR",
-    "sourceUrl": "https://chat.whatsapp.com/invite/8q30jUtxrGGIE8NALMWRWR",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.453Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/E89dw6tqKjo4dFC37f9jJh",
-    "sourceUrl": "https://chat.whatsapp.com/E89dw6tqKjo4dFC37f9jJh",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.453Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/DanGLBXYkxi6la0smuoTrf",
-    "sourceUrl": "https://chat.whatsapp.com/DanGLBXYkxi6la0smuoTrf",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:36.453Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://discord.com/invite/math",
-    "sourceUrl": "https://discord.com/invite/math",
-    "platform": "discord"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:38.861Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/IUpNikYNYnXBHktVCBHMD7",
-    "sourceUrl": "https://chat.whatsapp.com/IUpNikYNYnXBHktVCBHMD7",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:38.861Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/Kn8kKgVzJrl2j6vM6TNP8b?mode=gi_t",
-    "sourceUrl": "https://chat.whatsapp.com/Kn8kKgVzJrl2j6vM6TNP8b?mode=gi_t",
-    "platform": "whatsapp"
-  },
-  {
-    "rejectedAt": "2026-08-22T04:53:38.862Z",
-    "reason": "wrong-niche",
-    "candidateUrl": "https://chat.whatsapp.com/G4C8aVfDv7B5DxTAkP3GdA",
-    "sourceUrl": "https://chat.whatsapp.com/G4C8aVfDv7B5DxTAkP3GdA",
-    "platform": "whatsapp"
-  },
-  {
     "rejectedAt": "2026-08-22T04:53:38.862Z",
     "reason": "wrong-niche",
     "candidateUrl": "https://chat.whatsapp.com/CPbQ8NWWDkgHqMMxCPtQ9o",
@@ -34998,6 +34661,342 @@
     "reason": "wrong-niche",
     "candidateUrl": "https://chat.whatsapp.com/CSPkJUGjC1A0jib93FKtMJ",
     "sourceUrl": "https://chat.whatsapp.com/CSPkJUGjC1A0jib93FKtMJ",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.090Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/eactclasses2",
+    "sourceUrl": "https://t.me/s/EACTClasses2?before=252",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.095Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/nosignalgohome",
+    "sourceUrl": "https://t.me/s/nosignalgohome?before=110",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.096Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/faucetworld",
+    "sourceUrl": "https://t.me/s/faucetworld?before=3942",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.097Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/H727zq5EJ6i1tMOH8lzbaS",
+    "sourceUrl": "https://chat.whatsapp.com/H727zq5EJ6i1tMOH8lzbaS",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.098Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/IUe0HoSmeDN99EMHwI8a7r",
+    "sourceUrl": "https://chat.whatsapp.com/IUe0HoSmeDN99EMHwI8a7r",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.098Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/ESKrM7exgQ8CoyBxKQ8DGU",
+    "sourceUrl": "https://chat.whatsapp.com/ESKrM7exgQ8CoyBxKQ8DGU",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.099Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/FhCHSItzvY2ExB82EitlIc",
+    "sourceUrl": "https://chat.whatsapp.com/FhCHSItzvY2ExB82EitlIc",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.099Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/FChm5dyP2zRBGqI1d76BPH",
+    "sourceUrl": "https://chat.whatsapp.com/FChm5dyP2zRBGqI1d76BPH",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.100Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/KvuhkOW3BwEEcQ8jeXlDRi",
+    "sourceUrl": "https://chat.whatsapp.com/KvuhkOW3BwEEcQ8jeXlDRi",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.100Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/H82ynwdEOgbGUP79d2JvkW",
+    "sourceUrl": "https://chat.whatsapp.com/H82ynwdEOgbGUP79d2JvkW",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.101Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/LJr0bx2wxZS1eRNrJHTmXX",
+    "sourceUrl": "https://chat.whatsapp.com/LJr0bx2wxZS1eRNrJHTmXX",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.102Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/B7Mr7x7uJ4tJpUPHgrOM9G",
+    "sourceUrl": "https://chat.whatsapp.com/B7Mr7x7uJ4tJpUPHgrOM9G",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:52.102Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/IfMhCuDKRn62bYDfzX6VsX",
+    "sourceUrl": "https://chat.whatsapp.com/IfMhCuDKRn62bYDfzX6VsX",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.309Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/I0TCNqdbGTiLE4nXWQtKDB",
+    "sourceUrl": "https://chat.whatsapp.com/I0TCNqdbGTiLE4nXWQtKDB",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.310Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/Kg5Hq4i4JHfKbxFpRAa8Lo",
+    "sourceUrl": "https://chat.whatsapp.com/Kg5Hq4i4JHfKbxFpRAa8Lo",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.311Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/G6Qqgb6icRtA6b37Cq1ET0",
+    "sourceUrl": "https://chat.whatsapp.com/G6Qqgb6icRtA6b37Cq1ET0",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.311Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/your-whatsapp-group-link",
+    "sourceUrl": "https://chat.whatsapp.com/your-whatsapp-group-link",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.312Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/G29j7OMedEH6wpp3t5EbBN",
+    "sourceUrl": "https://chat.whatsapp.com/G29j7OMedEH6wpp3t5EbBN",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.312Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/DmwHg8YcCSfDNPcuHSqKJI",
+    "sourceUrl": "https://chat.whatsapp.com/DmwHg8YcCSfDNPcuHSqKJI",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.314Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/CaSKupLDcK5L0ptCym727D",
+    "sourceUrl": "https://chat.whatsapp.com/CaSKupLDcK5L0ptCym727D",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.315Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/jrfaddaofficial",
+    "sourceUrl": "https://t.me/s/jrfaddaofficial?before=29456",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.315Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/handamathlab",
+    "sourceUrl": "https://t.me/s/handamathlab?before=439",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.316Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/botsarchive?before=2675",
+    "sourceUrl": "https://t.me/s/BotsArchive?q=%23play&before=2675",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.316Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/takshzilashikshak",
+    "sourceUrl": "https://t.me/s/TakshzilaShikshak?before=1006",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.316Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/computerscienceprojects",
+    "sourceUrl": "https://t.me/s/computerscienceprojects",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.317Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/+12x3n3g-paixnzll",
+    "sourceUrl": "https://t.me/+12x3n3G-paIxNzll",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.318Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/LkaenNEfQcgDKEzudqr2pq",
+    "sourceUrl": "https://chat.whatsapp.com/LkaenNEfQcgDKEzudqr2pq",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.318Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/CnbEO0EjjMp3N0DAGGiHis",
+    "sourceUrl": "https://chat.whatsapp.com/CnbEO0EjjMp3N0DAGGiHis",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.318Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/EsbdgQxNOPrJYVuikhIstt",
+    "sourceUrl": "https://chat.whatsapp.com/EsbdgQxNOPrJYVuikhIstt",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.319Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/DYVgPXLf9ZeHKGXEMvB0h1",
+    "sourceUrl": "https://chat.whatsapp.com/DYVgPXLf9ZeHKGXEMvB0h1",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.319Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/Dr0rouAjlOZ8sR6tzUctyh",
+    "sourceUrl": "https://chat.whatsapp.com/Dr0rouAjlOZ8sR6tzUctyh",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.320Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/HY478Tt78ak0GBRz1daB78",
+    "sourceUrl": "https://chat.whatsapp.com/HY478Tt78ak0GBRz1daB78",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.320Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/DKkOr07rHn3BgQgUDStzJl",
+    "sourceUrl": "https://chat.whatsapp.com/DKkOr07rHn3BgQgUDStzJl",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.321Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/YOUR_GROUP_INVITE_CODE",
+    "sourceUrl": "https://chat.whatsapp.com/YOUR_GROUP_INVITE_CODE",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.321Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/CyXi4eOVSf8CxxZb2jzPz1",
+    "sourceUrl": "https://chat.whatsapp.com/CyXi4eOVSf8CxxZb2jzPz1",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.322Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/LMaRhBEwUhR0VoTPy1OE6B",
+    "sourceUrl": "https://chat.whatsapp.com/LMaRhBEwUhR0VoTPy1OE6B",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.322Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/JcAr8xqD9fl87azicPzt45",
+    "sourceUrl": "https://chat.whatsapp.com/JcAr8xqD9fl87azicPzt45",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.322Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/KEOdk9xkOuH9LSGkXSgwkIDiscord",
+    "sourceUrl": "https://chat.whatsapp.com/KEOdk9xkOuH9LSGkXSgwkIDiscord",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.323Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/I884MyLkn927NPHcceaw71",
+    "sourceUrl": "https://chat.whatsapp.com/I884MyLkn927NPHcceaw71",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.324Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/EYyJS48vqxaHtfCKSz7Ev3",
+    "sourceUrl": "https://chat.whatsapp.com/EYyJS48vqxaHtfCKSz7Ev3",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.324Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/I9erg1vyHds7Kolxrt6IFf?mode=ems_copy_t",
+    "sourceUrl": "https://chat.whatsapp.com/I9erg1vyHds7Kolxrt6IFf?mode=ems_copy_t",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.325Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://t.me/hosachannel",
+    "sourceUrl": "https://t.me/s/hosachannel?before=419",
+    "platform": "telegram"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.326Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/FD7ZqST4Ovd8P7WjuKVZvS",
+    "sourceUrl": "https://chat.whatsapp.com/FD7ZqST4Ovd8P7WjuKVZvS",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.326Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/B5SyeQVJgRH9MQzwql8YDN",
+    "sourceUrl": "https://chat.whatsapp.com/B5SyeQVJgRH9MQzwql8YDN",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.327Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/GP9iQN1qnhb1H3nFFPjutu",
+    "sourceUrl": "https://chat.whatsapp.com/GP9iQN1qnhb1H3nFFPjutu",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.328Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/IWxhj7xZkhnLs6PjQHAFOq?mode=gi_t",
+    "sourceUrl": "https://chat.whatsapp.com/IWxhj7xZkhnLs6PjQHAFOq?mode=gi_t",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.328Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/JajnMaVbvEb9p5BUZSamQc?mode=gi_t",
+    "sourceUrl": "https://chat.whatsapp.com/JajnMaVbvEb9p5BUZSamQc?mode=gi_t",
+    "platform": "whatsapp"
+  },
+  {
+    "rejectedAt": "2027-01-02T11:34:53.329Z",
+    "reason": "wrong-niche",
+    "candidateUrl": "https://chat.whatsapp.com/H6EjU27RuwgGlKXhmmnJir",
+    "sourceUrl": "https://chat.whatsapp.com/H6EjU27RuwgGlKXhmmnJir",
     "platform": "whatsapp"
   }
 ]
